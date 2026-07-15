@@ -1,0 +1,42 @@
+# ---------------------------------------------------------------
+# Unreal Engine generated / transient folders (rebuilt by engine)
+# ---------------------------------------------------------------
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Build folder (installed builds / packaged output)
+Build/
+
+# Plugin generated folders
+Plugins/**/Binaries/
+Plugins/**/Intermediate/
+
+# ---------------------------------------------------------------
+# IDE / build tool files (C++ projects; harmless for BP-only)
+# ---------------------------------------------------------------
+.vs/
+.vscode/
+.idea/
+*.sln
+*.suo
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+*.xcodeproj/
+*.xcworkspace/
+
+# ---------------------------------------------------------------
+# OS junk
+# ---------------------------------------------------------------
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# ---------------------------------------------------------------
+# Misc
+# ---------------------------------------------------------------
+*.tmp
+*.log
